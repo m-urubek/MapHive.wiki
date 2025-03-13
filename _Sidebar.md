@@ -1,1 +1,2 @@
-[page 1](https://github.com/m-urubek/MapHive/wiki/page-1)
+- [page 1](https://github.com/m-urubek/MapHive/wiki/page-1)
+  - [page 2](https://github.com/m-urubek/MapHive/wiki/page-1)

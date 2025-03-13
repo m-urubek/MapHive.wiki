@@ -1,1 +1,1 @@
-test
+[page 1](https://github.com/m-urubek/MapHive/wiki/page-1)
